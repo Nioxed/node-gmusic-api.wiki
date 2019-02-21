@@ -1,3 +1,12 @@
+# Getting Started
+First, install the package using NPM `npm install <packagenamegoesherestupid>`
+Then initialize the package using this:
+```js
+const gmusicapi = require('<packagenamegoesherestupid>');
+var gmusic = new gmusicapi(options);
+```
+Replace options with a valid [options object](https://github.com/Nioxed/node-gmusic-api/wiki/Options)
+
 # How it works.
 This package handles incoming data from my [Play Music State API](https://chrome.google.com/webstore/detail/play-music-state-api/dlbcboanleiapaacghkbhocdnfolhkec) and gives you objects/events to work with. Internally it's not much more than a small HTTP server with a event emitter attached.
 
